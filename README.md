@@ -133,7 +133,7 @@ From a live run of this Actor (Lucid Motors board, pulled 2026-12-04; descriptio
 
 ## Support
 
-Questions, a board you want added to the pack, or a field that came back empty? Contact: **apitoryhq@gmail.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
+Questions, a board you want added to the pack, or a field that came back empty? Contact: **support@apitory.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
 
 ---
 
